@@ -34,7 +34,7 @@ const Home = () => {
       {/* Features Section */}
       <section className="features">
         <div className="container">
-          <h2 className="section-title">Why Choose Pioneer?</h2>
+          <h2 className="section-title">Why Choose Harper & Whitman?</h2>
           <div className="features-grid">
             <div className="feature-card">
               <div className="feature-icon">🎯</div>
